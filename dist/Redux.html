@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body class="bg-mist-800">
+    <!-- navbar  -->
+    <nav class="w-full h-15 flex justify-between bg-mist-700 px-5 fixed">
+      <div class="max-w-74 flex justify-center items-center">
+        <img
+          class="h-12 w-12"
+          src="https://redux-toolkit.js.org/img/redux.svg"
+          alt=""
+        />
+        <p class="ml-2 text-[18px] text-purple-500 font-bold">Redux Toolkit</p>
+      </div>
+      <div class="text-white flex justify-center items-center ml-40 mr-10">
+        <ul
+          class="tracking-tight text-[18px] font-semibold flex justify-center text-center items-center gap-7 mr-8"
+        >
+          <li class="hover:text-purple-500 hover:cursor-pointer">
+            Getting Started
+          </li>
+          <li class="hover:text-purple-500 hover:cursor-pointer">Tutorials</li>
+          <li class="hover:text-purple-500 hover:cursor-pointer">
+            Usage Guide
+          </li>
+          <li class="hover:text-purple-500 hover:cursor-pointer">API</li>
+          <li class="hover:text-purple-500 hover:cursor-pointer">RTK Query</li>
+          <li class="hover:text-purple-500 hover:cursor-pointer">
+            Github
+            <i class="fa-solid fa-square-arrow-up-right"></i>
+          </li>
+          <li
+            class="h-8 w-8 rounded-full p-0 flex justify-center items-center border-mist-700 border-[7px] hover:border-mist-400"
+          >
+            <i class="fa-solid fa-circle-half-stroke text-[20px]"></i>
+          </li>
+        </ul>
+        <button
+          class="max-h-10 min-w-30 w-max p-4 rounded-xl bg-mist-800 border-[1px] border-mist-800 hover:border-white flex justify-center items-center gap-2"
+        >
+          <i class="fa-solid fa-magnifying-glass text-[12px] pt-0.5"></i>
+          <span class="text-lg font-light">Search</span>
+        </button>
+      </div>
+    </nav>
+    <!-- navbar ends -->
+    <!-- main section -->
+    <main>
+      <div class="h-15"></div>
+      <div
+        class="w-full h-90 bg-purple-800/90 flex justify-center items-center flex-col gap-5 mb-15"
+      >
+        <div class="flex justify-center items-center">
+          <div>
+            <img
+              class="h-20 w-20"
+              src="https://redux-toolkit.js.org/img/redux_white.svg"
+              alt=""
+            />
+          </div>
+          <p class="text-6xl text-white font-bold h-auto">Redux Toolkit</p>
+        </div>
+        <div class="text-white text-2xl">
+          <p>
+            The official, opinionated, batteries-included toolset for efficient
+            Redux development
+          </p>
+        </div>
+        <div
+          class="h-13 w-50 bg-white flex justify-center items-center text-xl font-bold text-black hover:text-purple-800/90 rounded-xl"
+        >
+          Get Started
+        </div>
+      </div>
+      <div class="flex justify-evenly items-center flex-wrap px-10">
+        <div class="h-80 w-60 text-white">
+          <div class="text-6xl text-center mb-5">
+            <i class="fa-regular fa-hand"></i>
+          </div>
+          <div class="text-4xl text-center font-bold mb-5">Simple</div>
+          <div class="text-white/50 text-lg">
+            <p>
+              Includes utilities to simplify common use cases like store setup,
+              creating reducers, immutable update logic, and more.
+            </p>
+          </div>
+        </div>
+        <div class="h-80 w-60 text-white">
+          <div class="text-6xl text-center mb-5">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <div class="text-4xl text-center font-bold mb-5">Opinionated</div>
+          <div class="text-white/50 text-lg">
+            <p>
+              Provides good defaults for store setup out of the box, and
+              includes the most commonly used Redux addons built-in.
+            </p>
+          </div>
+        </div>
+        <div class="h-80 w-60 text-white">
+          <div class="text-6xl text-center mb-5">
+            <i class="fa-brands fa-fort-awesome"></i>
+          </div>
+          <div class="text-4xl text-center font-bold mb-5">Powerful</div>
+          <div class="text-white/50 text-lg">
+            <p>
+              Takes inspiration from libraries like Immer and Autodux to let you
+              write "mutative" immutable update logic, and even create entire
+              "slices" of state automatically.
+            </p>
+          </div>
+        </div>
+        <div class="h-80 w-60 text-white">
+          <div class="text-6xl text-center mb-5">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+          <div class="text-4xl text-center font-bold mb-5">Effective</div>
+          <div class="text-white/50 text-lg">
+            <p>
+              Lets you focus on the core logic your app needs, so you can do
+              more work with less code.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="px-40 pt-30 pb-10">
+        <a href="#"
+          ><img
+            src="https://redux-toolkit.js.org/img/course-callout-mid.svg"
+            alt=""
+        /></a>
+      </div>
+      <div class="py-10">
+        <div class="text-center text-white font-bold text-4xl mb-20">
+          <p>Other libraries from Redux Team</p>
+        </div>
+        <div class="flex justify-center gap-50">
+          <div class="inline-block text-center">
+            <a
+              href="#"
+              class="hover:underline text-purple-500 font-bold text-2xl"
+            >
+              Redux
+              <i class="fa-solid fa-square-arrow-up-right"></i>
+            </a>
+
+            <p class="text-white text-lg mt-5">
+              A predictable state container for JavaScript applications
+            </p>
+          </div>
+          <div class="text-center">
+            <a
+              href="#"
+              class="hover:underline text-purple-500 font-bold text-2xl"
+            >
+              React-Redux
+              <i class="fa-solid fa-square-arrow-up-right"></i>
+            </a>
+
+            <p class="text-white text-lg mt-5">
+              Official React bindings for Redux
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- main end -->
+    <!-- footer  -->
+    <footer
+      class="bg-gray-700 flex justify-evenly text-white pb-50 pr-40 pt-10"
+    >
+      <div>
+        <h6 class="font-bold text-xl ml-2 mb-5">Docs</h6>
+        <ul class="text-white/80">
+          <li class="hover:text-purple-500 hover:underline m-2">
+            <a href="#">Getting Started</a>
+          </li>
+          <li class="hover:text-purple-500 hover:underline m-2">
+            <a href="#">Tutorials</a>
+          </li>
+          <li class="hover:text-purple-500 hover:underline m-2">
+            <a href="#">Usage Guide</a>
+          </li>
+          <li class="hover:text-purple-500 hover:underline m-2">
+            <a href="#">API Reference</a>
+          </li>
+          <li class="hover:text-purple-500 hover:underline m-2">
+            <a href="#">RTK Query</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h6 class="font-bold text-xl ml-2 mb-5">Docs</h6>
+        <ul class="text-white/80">
+          <li class="hover:text-purple-500 hover:underline m-2">
+            <a href="#"
+              >Stack Overflow <i class="fa-solid fa-square-arrow-up-right"></i
+            ></a>
+          </li>
+          <li class="hover:text-purple-500 hover:underline m-2">
+            <a href="#"
+              >Discord <i class="fa-solid fa-square-arrow-up-right"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h6 class="font-bold text-xl ml-2 mb-5">More</h6>
+        <ul class="text-white/80">
+          <li class="hover:text-purple-500 hover:underline m-2">
+            <a href="#"
+              >Github <i class="fa-solid fa-square-arrow-up-right"></i
+            ></a>
+          </li>
+          <li class="hover:text-purple-500 hover:underline m-2">
+            <a href="#">
+              <img
+                src="https://www.netlify.com/img/global/badges/netlify-light.svg"
+                alt=""
+              />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+    <!-- footer end  -->
+  </body>
+</html>
